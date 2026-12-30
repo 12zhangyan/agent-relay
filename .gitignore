@@ -1,0 +1,72 @@
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+*.local
+local.properties
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cer
+*.csr
+*.p7b
+*.provision
+
+# IDEs and OS files
+.idea/
+.vs/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# HarmonyOS
+.hvigor/
+.preview/
+.cxx/
+oh_modules/
+*.hap
+*.hsp
+*.app
+/apps/harmonyos/signing/
+
+# Windows desktop packages and local signing files
+/apps/desktop/**/AppPackages/
+/apps/desktop/**/BundleArtifacts/
+/apps/desktop/signing/
+*.msix
+*.msixbundle
+*.msixupload
+*.appx
+*.appxbundle
+*.appxupload
+
+# Build outputs and local runs
+__pycache__/
+*.py[cod]
+node_modules/
+build/
+dist/
+out/
+target/
+bin/
+obj/
+coverage/
+TestResults/
+*.log
+*.dmp
+/artifacts/
+
+# Local agent settings and temporary workflow files
+AGENTS.md
+AGENTS.override.md
+/.codex/
+/.agents/
+/docs/work/.workflow.lock
+/docs/work/*/.index-*.tmp
+/project-html/
